@@ -21,7 +21,7 @@
 
 ## Prerequisites
 
-This plugin bridges DSH to your local `bugx` CLI (`>=0.1.7`). Install `bugx-cli` first:
+This plugin bridges DSH to your local `bugx` CLI (`>=0.1.8`). Install `bugx-cli` first:
 
 ```bash
 # Python (>=3.11)
