@@ -19,23 +19,9 @@
 - **Session-aware MCP bridge (`index.js`)**: Keeps BugX tool schemas registered process-wide while spawning an isolated `bugx mcp serve --root <session-cwd>` process per DSH session working directory.
 - **Web sidebar UI (`client.js`)**: Adds the BugX brand icon and quick-command sidebar tab to the DSH Web interface.
 
-## Prerequisites
+## Zero-Manual-Install Runtime
 
-This plugin bridges DSH to your local `bugx` CLI (`>=0.1.20`). Install `bugx-cli` first:
-
-```bash
-# Python (>=3.11)
-pip install bugx-cli
-
-# or Node.js (>=18)
-npm install -g bugx-cli
-```
-
-Verify installation:
-
-```bash
-bugx --version
-```
+`bugx-cli` (`>=0.1.22`) is installed automatically via plugin `dependencies` (`package.json`), and `index.js` puts the bundled binary on `PATH`. On first run, if no system Python >= 3.11 exists, `bugx-cli` automatically provisions and SHA-256 verifies an isolated standalone Python runtime under `~/.bugx/python` (no manual `pip install` or Python setup required; optional `BUGX_PYTHON` override is supported for offline environments).
 
 ## Install in DSH
 
