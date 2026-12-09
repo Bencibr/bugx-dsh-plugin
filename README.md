@@ -21,7 +21,7 @@
 
 ## Zero-Manual-Install Runtime
 
-`bugx-cli` (`>=0.1.22`) is installed automatically via plugin `dependencies` (`package.json`), and `index.js` puts the bundled binary on `PATH`. On first run, if no system Python >= 3.11 exists, `bugx-cli` automatically provisions and SHA-256 verifies an isolated standalone Python runtime under `~/.bugx/python` (no manual `pip install` or Python setup required; optional `BUGX_PYTHON` override is supported for offline environments).
+`bugx-cli` (`>=0.1.23`) is installed automatically via plugin `dependencies` (`package.json`), and `index.js` puts the bundled binary on `PATH`. On first run, if no system Python >= 3.11 exists, `bugx-cli` automatically provisions and SHA-256 verifies an isolated standalone Python runtime under `~/.bugx/python` (no manual `pip install` or Python setup required; optional `BUGX_PYTHON` override is supported for offline environments).
 
 ## Install in DSH
 
